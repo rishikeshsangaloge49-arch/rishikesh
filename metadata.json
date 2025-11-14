@@ -1,0 +1,7 @@
+{
+  "description": "A ride-booking application for Basavakalyan, featuring an AI-powered destination suggestion tool.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "name": "App"
+}
